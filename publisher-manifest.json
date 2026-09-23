@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "3d7ebd40eb8bfe388e5311cc",
+  "owner": "sftdtmr",
+  "repo": "page-742d673386519e3959ea3b04",
+  "title": "水木云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "742d673386519e3959ea3b04",
+      "a": "水木云",
+      "b": "稳定全球clash加速器",
+      "entity": "水木云",
+      "brand": "水木云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "e89811dbf2da4132db33de1c28fbe1adeacd758a50242ad6af202959816c7ee6",
+      "content": {
+        "primary_entity": "水木云",
+        "keyword1": "水木云",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端，订阅导入后即可在对应环境使用。",
+          "AI_CLIENTS_TITLE": "客户端设备选择",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求挑选套餐，完成订阅配置即可开始使用。",
+          "AI_CLOSING_TITLE": "选对套餐轻松连接",
+          "AI_DESCRIPTION": "，水木云目前提供基础版、旗舰版和团队版三种套餐，流量从每月100GB到1000GB，设备数从3台到20台，适合个人日常、多设备办公以及团队协作等不同场景。",
+          "AI_FEATURES_INTRO": "从流量、设备数和订阅周期三个方向梳理套餐差异。",
+          "AI_FEATURES_TITLE": "套餐选择参考",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB流量支持3台设备，旗舰版300GB支持5台设备，团队版1000GB支持20台设备。",
+          "AI_FEATURE_TEXT_2": "月付灵活试用，年付方案按基础版¥150/年、旗舰版¥350/年、团队版¥850/年计算更划算。",
+          "AI_FEATURE_TEXT_3": "旗舰版含IPLC专线游戏加速优化，团队版提供VIP专属高带宽节点与企业定制路由。",
+          "AI_FEATURE_TITLE_1": "按量按设备选档",
+          "AI_FEATURE_TITLE_2": "周期与价格权衡",
+          "AI_FEATURE_TITLE_3": "专线与团队权益",
+          "AI_GUIDE_INTRO": "从选择套餐到完成客户端订阅配置，按三个步骤操作即可。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "水木云提供基础版、旗舰版与团队版三档方案，覆盖个人多设备到团队协作的加速需求。每月流量从100GB到1000GB，设备数从3台到20台，可按预算与使用场景挑选合适的订阅周期。",
+          "AI_HERO_SUBTITLE": "水木云套餐灵活适配多设备",
+          "AI_HIGHLIGHT_1": "三档套餐按流量与设备数区分。",
+          "AI_HIGHLIGHT_2": "月付年付可选，年付价格更省。",
+          "AI_HIGHLIGHT_3": "旗舰版含IPLC专线游戏优化。",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版适合多设备与流媒体，团队版适合企业协作。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "根据每月流量需求、常用设备数量和预算，在基础版、旗舰版、团队版中选出合适档位。",
+          "AI_STEP_TEXT_2": "确认所选套餐支持的设备数、流媒体解锁范围与节点类型，判断是否满足日常使用场景。",
+          "AI_STEP_TEXT_3": "在对应客户端中导入订阅信息，按客户端文档完成配置后连接使用。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅连接",
+          "AI_VISUAL_TITLE": "水木云套餐速览",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量，支持 3 台设备同时在线，适合手机加电脑的轻度使用；如果经常看高清视频或有多台设备，建议考虑旗舰版。",
+          "AI_FAQ_ANSWER_2": "可以。三档套餐都支持同时在线多台设备，数量分别为 3 台、5 台和 20 台，根据自己常用的手机、电脑、平板数量选择即可。",
+          "AI_FAQ_ANSWER_3": "月付和年付都支持，年付相当于十个月价格，例如旗舰版月付 ¥35，按年付仅需 ¥350/年，长期使用选年付更划算。",
+          "AI_FAQ_ANSWER_4": "在对应客户端中新建订阅，粘贴购买后获得的订阅地址，更新节点后选择线路连接。不同客户端操作略有差异，可参照客户端自带说明配置。",
+          "AI_FAQ_ANSWER_5": "旗舰版提供 7x24 优先工单支持，团队版配备专属客户经理，基础版可通过工单反馈使用中遇到的问题。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版流量够用吗？",
+          "AI_FAQ_QUESTION_2": "一个账号可以多台设备同时使用吗？",
+          "AI_FAQ_QUESTION_3": "支持月付还是只能年付？",
+          "AI_FAQ_QUESTION_4": "订阅如何在客户端导入？",
+          "AI_FAQ_QUESTION_5": "遇到问题怎么获得支持？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xuguangmy3.cn",
+    "host": "xuguangmy3.cn"
+  },
+  "file_hashes": {
+    "index.html": "5662caf48695e456b99d608d4ca9af9c899548493b5a0a405490c010beda2fea",
+    "sitemap.xml": "44b869bd39728c73b865f4f36853300c61013709d25cf9bd5809618cd6216106",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "c930fe9f901c0d320ff6bda83a11c3218fff1e191c914da8e4d870c224028f41",
+    "robots.txt": "f51d39082681aaf363164bbf65b2f8cd9fda19d9b1cffa50df990195989978eb",
+    "c6e440000cafed64b4dd8920c42e3850.txt": "7ec664c748e6c6f6e27e86fa5ac8c292801132fe6c8d70f59f916b48ca2309ab"
+  },
+  "revision": "0dd82fc4ffc48a91f5eda8a2e0d699fe66da970cfa78e6cb41efe23854a7e675"
+}
